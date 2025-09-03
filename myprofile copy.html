@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>서재원 프로필 페이지</title>
+  <style>
+    body {
+      font-family: 'Helvetica Neue', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      width: 80%;
+      margin: auto;
+    }
+    header, footer {
+      text-align: center;
+      padding: 20px;
+      background: #f0f0f0;
+    }
+    .profile {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 20px;
+    }
+    .image {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+    .image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .info {
+      flex: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- (1) 헤더 -->
+    <header>
+      <h1>서재원 프로필 페이지</h1>
+    </header>
+
+    <!-- (2) 프로필 영역 -->
+    <div class="profile">
+      <div class="image">
+        <img src="myimage.jpeg" alt="서재원 프로필 이미지">
+      </div>
+      <div class="info">
+        <h2>서재원</h2>
+        <p>커머스 Spring 1기 수강생입니다.</p>
+        <p>백엔드 개발자를 꿈꾸며 웹개발 기초 과제를 수행하고 있습니다.</p>
+        <p>부족함은 많지만 노력만큼은 가장 넘치는 구성원이 되겠습니다!</p>
+      </div>
+    </div>
+
+    <!-- (3) 취미나 관심사 영역 -->
+    <div class="hobby">
+      <h3>취미</h3>
+      <p>코딩, 여행, 음악 감상</p>
+    </div>
+
+    <!-- (4) 푸터 -->
+    <footer>
+      <p>📧 이메일: example@email.com</p>
+    </footer>
+  </div>
+</body>
+</html>
